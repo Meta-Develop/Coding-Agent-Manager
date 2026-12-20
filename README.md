@@ -156,22 +156,10 @@ backup for every managed-tool configuration replacement. The reasoning is in
 [`docs/SECURITY_MODEL.md`](docs/SECURITY_MODEL.md); to report a vulnerability,
 see [`SECURITY.md`](SECURITY.md).
 
-## Contributing
-
-Contributions are welcome, especially provider research and new adapters. Start
-with [`CONTRIBUTING.md`](CONTRIBUTING.md).
-
 ## Relationship to other projects
 
-Coding Agent Manager is an independent implementation. It was inspired by the
-_problem_ that [`lbjlaq/Antigravity-Manager`][upstream] solves for a single
-vendor, and applies a provider-adapter design across multiple coding agents.
-The Gemini Google OAuth loopback and token-exchange approach is adapted from
-that project and credited in [`NOTICE`](NOTICE). This project is not a fork of
-it. The reasoning is recorded in
-[`docs/adr/0006-clean-room-independent-implementation.md`](docs/adr/0006-clean-room-independent-implementation.md).
-
-[upstream]: https://github.com/lbjlaq/Antigravity-Manager
+Coding Agent Manager applies a provider-adapter design across multiple coding
+agents. Historical notices and attributions are retained in [`NOTICE`](NOTICE).
 
 **This project is not affiliated with, endorsed by, or sponsored by Anthropic,
 OpenAI, Anysphere, xAI, Google, or any other vendor whose tools it manages.**
