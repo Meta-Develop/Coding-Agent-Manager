@@ -19,8 +19,8 @@ CI fails the release if they disagree.
 2. Move `CHANGELOG.md`'s `Unreleased` section under the new version heading with
    today's date. Every user-visible change is listed; "various fixes" is not a
    changelog entry.
-3. Bump the version in the three files above in one commit:
-   `chore(release): v0.2.0`.
+3. Bump the version in the three files above in one commit (for example,
+   `Bump Coding Agent Manager version to 0.2.0`).
 4. Tag `v0.2.0` and push the tag. The release workflow builds every platform,
    attaches checksummed artifacts, and opens a draft release.
 5. Review the draft: verify the artifact list is complete and the checksums are
